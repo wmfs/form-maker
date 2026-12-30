@@ -1,3 +1,18 @@
+## [1.14.0](https://github.com/wmfs/form-maker/compare/v1.13.0...v1.14.0) (2026-12-30)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#384](https://github.com/wmfs/form-maker/issues/384)) ([fb12072](https://github.com/wmfs/form-maker/commit/fb1207271d94343858b6fbd7b5b330943afa266c))
+* **deps-dev:** update dependency semantic-release to v26 ([#385](https://github.com/wmfs/form-maker/issues/385)) ([1946f4b](https://github.com/wmfs/form-maker/commit/1946f4b36e11d05a64d0b71c9c3e6c5f45f5183c))
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#389](https://github.com/wmfs/form-maker/issues/389)) ([f20beb2](https://github.com/wmfs/form-maker/commit/f20beb2a4cadf98443391ecdcc9eb76ad1840c3d))
+* **deps-dev:** update devdependencies (non-major) ([#386](https://github.com/wmfs/form-maker/issues/386)) ([3d57be3](https://github.com/wmfs/form-maker/commit/3d57be3858cdfab4e4d8f791ca0cfc498b7abda8))
+* **deps:** update dependency js-yaml to v5.6.1 ([#388](https://github.com/wmfs/form-maker/issues/388)) ([3e50a6d](https://github.com/wmfs/form-maker/commit/3e50a6d3b20d3941ce6df1c6f56f3332ce63aa8b))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([47bbf77](https://github.com/wmfs/form-maker/commit/47bbf77512140071b7233da48ac882c725822b01))
+* use wmfs/tymly-ci@1 [sc-34622] ([#383](https://github.com/wmfs/form-maker/issues/383)) ([60f9d8c](https://github.com/wmfs/form-maker/commit/60f9d8c2d2b18a1072aaeb8ffdce0018ade4cc01))
+
 ## [1.13.0](https://github.com/wmfs/form-maker/compare/v1.12.0...v1.13.0) (2026-11-06)
 
 ### Build system dependencies :hammer:
